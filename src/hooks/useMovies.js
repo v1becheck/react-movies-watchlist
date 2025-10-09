@@ -53,6 +53,7 @@ export function useMovies(query, callback) {
     if (query.length < 3) {
       setMovies([]);
       setError('');
+      setIsLoading(false);
       return;
     }
 
