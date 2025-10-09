@@ -42,7 +42,7 @@ export function useMovies(query, callback) {
       } catch (err) {
         console.error(err.message);
 
-        if (err.name === 'AbortError') {
+        if (err.name !== 'AbortError') {
           setError(err.message);
         }
       } finally {
