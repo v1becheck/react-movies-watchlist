@@ -4,7 +4,7 @@ import { useKey } from '../hooks/useKey';
 export function Logo() {
   return (
     <div className='logo'>
-      <span role='img'>🍿</span>
+      {/* <span role='img'>🍿</span> */}
       <h1>usePopcorn</h1>
     </div>
   );
